@@ -1,0 +1,19 @@
+# depslib dependency file v1.0
+1768321462 source:c:\users\denis\documents\proiectip\main.cpp
+	<windows.h>
+	<iostream>
+	<vector>
+	<stack>
+	<string>
+	<cmath>
+	<cstdlib>
+	<cstdio>
+	<cstring>
+	<fstream>
+	<iomanip>
+	<cfloat>
+	<ctime>
+	<graphics.h>
+	<winbgim.h>
+	<conio.h>
+
