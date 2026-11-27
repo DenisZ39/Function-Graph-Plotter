@@ -1,20 +1,24 @@
-# Function Graph Plotter 📈
+# Function Graph Plotter
 
-A procedural C application designed to parse mathematical functions and dynamically render their graphical representations. This project explores low-level pixel manipulation, coordinate scaling, and algorithmic logic without relying on heavy external frameworks.
+An interactive C++ mathematical expression compiler and 2D function plotter built with WinBGIm (`graphics.h`).
 
-## 🚀 Features
-* **Mathematical Parsing:** Interprets user-input mathematical functions and evaluates values dynamically.
-* **Coordinate Mapping:** Custom algorithms to scale and map mathematical coordinates $(x, y)$ directly onto screen pixels.
-* **Optimized Rendering:** Uses structural data types and efficient loops in C for precise, pixel-by-pixel graph drawing.
+## Features
 
-## 🛠️ Tech Stack
-* **Language:** C
-* **Core Concepts:** Data structures, procedural programming, coordinate geometry, memory management.
+- **Shunting-Yard Compiler & RPN Evaluator:** Compiles infix expressions into Reverse Polish Notation (`compileToRPN`) and evaluates them on a stack (`evalRPN`), supporting `+`, `-`, `*`, `/`, `^`, `sin`, `cos`, `tan`, `ctg`, `ln`, `sqrt`, `abs`, and `exp` with domain validation.
+- **Interactive Double-Buffered 2D Renderer:** Plots up to 6 simultaneous color-coded functions with smooth double-buffered updates (`setvisualpage`), custom math-to-pixel coordinate mapping, and real-time pan (`W`/`A`/`S`/`D`) and zoom (`+`/`-`, scale `1e-3` to `1e10`).
+- **Numerical Integration & Point Analysis:** Approximates definite integrals using a 2,000-interval midpoint Riemann sum (`calcIntegral`) with live shaded area visualization, interactive `f(x)` evaluation, and cursor coordinate inspection.
+- **Session Persistence:** Saves and reloads active function sets from `data.txt`.
 
-## 💡 Academic Context
-Developed as part of the **Introduction to Programming** (IP) coursework to master fundamental computer science principles, control structures, and the translation of mathematical logic into functional software.
+## Tech Stack
 
-## ⚙️ How to Run
-1. Clone this repository:
-   ```bash
-   git clone [https://github.com/DenisZ39/Function-Graph-Plotter.git](https://github.com/your-username/Function-Graph-Plotter.git)
+- **Language:** C++ (STL `vector`, `stack`, `cmath`, `fstream`)
+- **Graphics / UI:** WinBGIm (`graphics.h`, `winbgim.h`) on Windows
+- **Project:** Code::Blocks (`ProiectIP.cbp`)
+
+## Build & Run
+
+```bash
+git clone https://github.com/DenisZ39/Function-Graph-Plotter.git
+```
+
+Open `ProiectIP.cbp` in Code::Blocks (with MinGW and the WinBGIm library configured) and build/run `main.cpp`.
